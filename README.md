@@ -1,7 +1,7 @@
 # hi, i'm widya 👋
 
 ## about me 
-i am passionate about turning data into meaningful insights and exploring how artificial intelligence can solve real-world problems
+passionate about turning data into meaningful insights and exploring how artificial intelligence can solve real-world problems
 
 ## currently learning
 - exploratory data analysis
